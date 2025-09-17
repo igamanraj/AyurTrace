@@ -68,7 +68,7 @@ export function Footer() {
         <Separator className="mb-8" />
 
         <div className="flex flex-col md:flex-row justify-between items-center text-muted-foreground">
-          <p>&copy; 2024 AyurTrace. All rights reserved.</p>
+          <p>&copy; 2025 AyurTrace. All rights reserved.</p>
           <p className="mt-4 md:mt-0 text-sm">
             Empowering transparency in traditional medicine through blockchain technology.
           </p>
