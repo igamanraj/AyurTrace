@@ -20,13 +20,17 @@ export function HeroSection() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-8">
             <Button size="lg" className="text-lg px-8 py-6 group">
-              Explore the Solution
+              <a href="https://ayur-trace-six.vercel.app">
+              Demo
+              </a>
               <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
             </Button>
 
             <Button variant="outline" size="lg" className="text-lg px-8 py-6 group bg-transparent">
               <QrCode className="mr-2 h-5 w-5" />
+              <a href="https://ayur-trace-six.vercel.app/qr-verification">
               Scan a QR Demo
+              </a>
             </Button>
           </div>
         </div>

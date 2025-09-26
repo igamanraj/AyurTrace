@@ -32,12 +32,16 @@ export function DemoSection() {
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <Button size="lg" className="group">
                     <Play className="mr-2 h-5 w-5 group-hover:scale-110 transition-transform" />
+                    <a href="https://ayur-trace-six.vercel.app">
                     Watch Live Demo
+                    </a>
                   </Button>
 
                   <Button variant="outline" size="lg" className="group bg-transparent">
                     <ExternalLink className="mr-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
+                    <a href="https://ayur-trace-six.vercel.app/qr-verification">
                     Try Interactive Scan
+                    </a>
                   </Button>
                 </div>
               </div>
